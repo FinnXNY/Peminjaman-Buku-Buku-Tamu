@@ -1,12 +1,12 @@
 # 📚 Sistem Buku Tamu Digital
-### Dinas Kearsipan & Perpustakaan (Diskerpus) Kota Bengkulu
+### Dinas Kearsipan & Perpustakaan 
 
 ![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-MariaDB_10.4-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-Aplikasi web berbasis PHP untuk mengelola data kunjungan tamu, peminjaman buku, dan statistik pengunjung secara digital di lingkungan Dinas Kearsipan & Perpustakaan Kota Bengkulu.
+Aplikasi web berbasis PHP untuk mengelola data kunjungan tamu, peminjaman buku, dan statistik pengunjung secara digital di lingkungan Dinas Kearsipan & Perpustakaan
 
 ---
 
@@ -91,7 +91,7 @@ BUKU/
 
 **1. Clone atau download repositori ini**
 ```bash
-git clone https://github.com/username/buku-tamu-diskerpus.git
+git clone https://github.com/username/buku-tamu-diskerpus.git](https://github.com/FinnXNY/Peminjaman-Buku-Buku-Tamu.git
 ```
 Atau ekstrak file ZIP ke folder `htdocs` (XAMPP) atau `www` (Laragon).
 
